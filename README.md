@@ -1,1 +1,1 @@
-This is website tailored for financial literacy
+This is a website tailored for financial literacy
